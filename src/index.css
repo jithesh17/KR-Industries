@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&family=Inter:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+.font-archivo {
+  font-family: "Archivo", sans-serif;
+}
+
+.font-vogun {
+  font-family: "Vogun", sans-serif;
+}
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+/* Testimonials Swiper Navigation Arrows */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #946603 !important;
+  width: 40px !important;
+  height: 40px !important;
+}
+
+/* Change arrow icon size */
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 24px !important;
+  font-weight: bold;
+}
