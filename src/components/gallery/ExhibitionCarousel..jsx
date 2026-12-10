@@ -5,15 +5,17 @@ import { Navigation, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 
-const exhibitionImages = [
-  
-  "/src/assets/images/gallery/exhibition-1.jpg",
-  "/src/assets/images/gallery/exhibition-2.jpg",
-  "/src/assets/images/gallery/exhibition-3.jpg",
-  "/src/assets/images/gallery/exhibition-1.jpg",
-  "/src/assets/images/gallery/exhibition-2.jpg",
-  "/src/assets/images/gallery/exhibition-3.jpg",
+import exhibition1 from "../../assets/images/gallery/exhibition-1.jpg";
+import exhibition2 from "../../assets/images/gallery/exhibition-2.jpg";
+import exhibition3 from "../../assets/images/gallery/exhibition-3.jpg";
 
+const exhibitionImages = [
+  exhibition1,
+  exhibition2,
+  exhibition3,
+  exhibition1,
+  exhibition2,
+  exhibition3,
 ];
 
 const ExhibitionCarousel = () => {
