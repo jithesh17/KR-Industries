@@ -1,20 +1,17 @@
-
 import Container from "../common/Container";
 import Button from "../common/Button";
-
+import { useNavigate } from "react-router-dom";
 import heroMain from "../../assets/images/home/hero-main.jpg";
 import heroVideo from "../../assets/images/home/hero-video.png";
 
 const HeroSection = () => {
+  const navigate = useNavigate();
   return (
     <section className="w-full bg-white py-8 sm:py-10 lg:py-12">
-
       <Container>
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.8fr_0.9fr] lg:gap-10">
-
           {/* Left Side - Hero Content */}
           <div className="relative isolate flex min-h-[400px] items-center overflow-hidden rounded-[24px] sm:min-h-[440px] lg:min-h-[390px]">
-
             {/* Background Image */}
             <img
               src={heroMain}
@@ -27,40 +24,36 @@ const HeroSection = () => {
 
             {/* Hero Text Content */}
             <div className="w-full max-w-[650px] px-5 py-10 sm:px-8 lg:px-10">
-
               <p className="mb-4 font-inter text-xs text-gray-400 sm:text-sm">
                 kr industries
               </p>
 
               <h1 className="mb-5 font-inter text-3xl font-bold leading-[1.15] tracking-tight text-[#202B3B] sm:text-4xl lg:text-[34px] xl:text-[38px]">
-                Best quality of wooden items to fill the thirst in packing industries
+                Best quality of wooden items to fill the thirst in packing
+                industries
               </h1>
 
               <p className="mb-6 max-w-[550px] font-inter text-sm leading-relaxed text-gray-500">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
               </p>
 
               {/* Hero Buttons */}
               <div className="flex flex-wrap items-center gap-3 sm:gap-4">
-
-                <Button variant="primary">
+                <Button variant="primary" onClick={() => navigate("/products")}>
                   OUR PRODUCT <span aria-hidden="true">→</span>
                 </Button>
 
-                <Button variant="outline">
+                <Button variant="outline" onClick={() => navigate("/gallery")}>
                   EXPLORE MORE <span aria-hidden="true">→</span>
                 </Button>
-
               </div>
             </div>
           </div>
 
           {/* Right Side - Video Preview */}
           <div className="flex w-full justify-center lg:justify-end">
-
             <div className="group relative aspect-square w-full max-w-[300px] overflow-hidden rounded-[24px] sm:max-w-[340px] lg:max-w-[280px] xl:max-w-[300px]">
-
               <img
                 src={heroVideo}
                 alt="KR Industries wooden packaging products"
@@ -86,10 +79,8 @@ const HeroSection = () => {
                   />
                 </svg>
               </button>
-
             </div>
           </div>
-
         </div>
       </Container>
     </section>
