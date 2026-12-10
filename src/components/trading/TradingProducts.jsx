@@ -2,6 +2,8 @@
 import { Truck, ArrowUpRight } from "lucide-react";
 import Container from "../common/Container";
 import Button from "../common/Button";
+import tradingImage1 from "../../assets/images/trading/image1.png";
+import tradingImage2 from "../../assets/images/trading/image2.png";
 
 const tradingProducts = [
   {
@@ -9,7 +11,7 @@ const tradingProducts = [
     badge: "LOREM IPSUM",
     description:
       "Pine & Spruce Wood is widely used in packaging industry, high-value carpentry items such as furniture, window frames, panelling, floors, wooden houses and roofing.",
-    image: "/src/assets/images/trading/image1.png",
+    image: tradingImage1,
     points: [
       "We directly import Pine and Spruce from European Countries, which is known for its KD and HT Value.",
       "Regular Cut sizes are imported which is used for packaging purpose and interiors, furnishing uses, etc.",
@@ -21,7 +23,7 @@ const tradingProducts = [
     badge: "LOREM IPSUM",
     description:
       "Pine & Spruce Wood is widely used in packaging industry, high-value carpentry items such as furniture, window frames, panelling, floors, wooden houses and roofing.",
-    image: "/src/assets/images/trading/image2.png",
+    image: tradingImage2,
     points: [
       "We directly import quality timber from reliable sources.",
       "Regular Cut sizes are imported for packaging purposes and interiors.",
