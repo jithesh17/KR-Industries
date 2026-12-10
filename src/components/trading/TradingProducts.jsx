@@ -1,4 +1,3 @@
-
 import { Truck, ArrowUpRight } from "lucide-react";
 import Container from "../common/Container";
 import Button from "../common/Button";
@@ -70,8 +69,10 @@ const TradingProducts = () => {
                 </ul>
 
                 <div className="flex items-center justify-between">
-                  <Button variant="outline"
-                  onClick={() => Navigate("/contact")}>
+                  <Button
+                    variant="outline"
+                    onClick={() => navigate("/contact")}
+                  >
                     Get a Quote
                     <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#946603] text-white">
                       <ArrowUpRight size={18} />
