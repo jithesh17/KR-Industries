@@ -2,7 +2,7 @@
 import Container from "../common/Container";
 
 import ukraine from "../../assets/images/countries/ukraine.png";
-import russia from "../../assets/images/countries/russia.png";
+import russia from "../../assets/images/countries/Russia.png";
 import latvia from "../../assets/images/countries/latvia.png";
 import lithuania from "../../assets/images/countries/lithuania.png";
 import china from "../../assets/images/countries/china.png";
