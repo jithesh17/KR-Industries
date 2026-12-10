@@ -1,5 +1,13 @@
 
 import { motion } from "framer-motion";
+import image1 from "../../assets/images/aboutus/image1.jpg";
+import image2 from "../../assets/images/aboutus/image2.jpg";
+import image3 from "../../assets/images/aboutus/image3.jpg";
+import image4 from "../../assets/images/aboutus/image4.jpg";
+import image5 from "../../assets/images/aboutus/image5.jpg";
+import image6 from "../../assets/images/aboutus/image6.jpg";
+import image7 from "../../assets/images/aboutus/image7.jpg";
+
 
 const AboutCompany = () => {
   const columnVariants = {
@@ -55,7 +63,7 @@ const AboutCompany = () => {
               variants={columnVariants}
             >
               <img
-                src="/src/assets/images/aboutus/image1.jpg"
+                src={image1}
                 alt="KR Industries workshop"
                 className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
               />
@@ -68,7 +76,7 @@ const AboutCompany = () => {
             >
               <div className="min-h-0 flex-1 overflow-hidden">
                 <img
-                  src="/src/assets/images/aboutus/image2.jpg"
+                  src={image2}
                   alt="Woodworking"
                   className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
                 />
@@ -76,7 +84,7 @@ const AboutCompany = () => {
 
               <div className="min-h-0 flex-1 overflow-hidden">
                 <img
-                  src="/src/assets/images/aboutus/image3.jpg"
+                  src={image3}
                   alt="Wood processing"
                   className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
                 />
@@ -89,7 +97,7 @@ const AboutCompany = () => {
               variants={columnVariants}
             >
               <img
-                src="/src/assets/images/aboutus/image4.jpg"
+                src={image4}
                 alt="Wood manufacturing"
                 className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
               />
@@ -102,7 +110,7 @@ const AboutCompany = () => {
             >
               <div className="min-h-0 flex-1 overflow-hidden">
                 <img
-                  src="/src/assets/images/aboutus/image5.jpg"
+                  src={image5}
                   alt="Wood cutting process"
                   className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
                 />
@@ -110,7 +118,7 @@ const AboutCompany = () => {
 
               <div className="min-h-0 flex-1 overflow-hidden">
                 <img
-                  src="/src/assets/images/aboutus/image6.jpg"
+                  src={image6}
                   alt="Carpentry work"
                   className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
                 />
@@ -123,7 +131,7 @@ const AboutCompany = () => {
               variants={columnVariants}
             >
               <img
-                src="/src/assets/images/aboutus/image7.jpg"
+                src={image7}
                 alt="Woodworking at KR Industries"
                 className="h-full w-full object-cover transition-transform duration-500 ease-in-out hover:scale-110"
               />
