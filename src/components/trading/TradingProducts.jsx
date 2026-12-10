@@ -6,6 +6,7 @@ import tradingImage2 from "../../assets/images/trading/image2.png";
 import { useNavigate } from "react-router-dom";
 
 const tradingProducts = [
+  
   {
     title: "Pine, Spruce Wood",
     badge: "LOREM IPSUM",
@@ -33,6 +34,7 @@ const tradingProducts = [
 ];
 
 const TradingProducts = () => {
+   const navigate = useNavigate();
   return (
     <section className="bg-white py-6 sm:py-8 lg:py-10">
       <Container>
