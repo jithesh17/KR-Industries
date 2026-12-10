@@ -1,3 +1,5 @@
+import tradingImage from "../../assets/images/trading/image3.jpg";
+
 
 const TradingBanner = () => {
   return (
@@ -6,7 +8,7 @@ const TradingBanner = () => {
       style={{
         backgroundImage: `
           linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-          url('/src/assets/images/trading/image3.jpg')
+          url(${tradingImage})
         `,
       }}
     >
