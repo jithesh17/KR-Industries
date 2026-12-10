@@ -1,71 +1,81 @@
 import React from "react";
 import Container from "../common/Container";
 import Button from "../common/Button";
+import gallery1 from "../../assets/images/gallery/gallery-1.jpg";
+import gallery2 from "../../assets/images/gallery/gallery-2.jpg";
+import gallery3 from "../../assets/images/gallery/gallery-3.jpg";
+import gallery4 from "../../assets/images/gallery/gallery-4.jpg";
+import gallery5 from "../../assets/images/gallery/gallery-5.jpg";
+import gallery6 from "../../assets/images/gallery/gallery-6.jpg";
+import gallery7 from "../../assets/images/gallery/gallery-7.jpg";
+import gallery8 from "../../assets/images/gallery/gallery-8.jpg";
+import gallery9 from "../../assets/images/gallery/gallery-9.jpg";
+import gallery10 from "../../assets/images/gallery/gallery-10.jpg";
 
 const galleryImages = [
   {
     id: 1,
-    src: "/src/assets/images/gallery/gallery-1.jpg",
+    src: gallery1,
     className: "col-span-2 row-span-1",
     roundedClass: "rounded-tr-2xl ",
   },
   {
     id: 2,
-    src: "/src/assets/images/gallery/gallery-2.jpg",
+    src: gallery2,
     className: "col-span-2 row-span-2",
     roundedClass: "rounded-2xl",
   },
   {
     id: 3,
-    src: "/src/assets/images/gallery/gallery-3.jpg",
+    src: gallery3,
     className: "col-span-1 row-span-1",
     roundedClass: "rounded-tr-2xl ",
   },
   {
     id: 4,
-    src: "/src/assets/images/gallery/gallery-4.jpg",
+    src: gallery4,
     className: "col-span-1 row-span-1",
     roundedClass: "rounded-tl-2xl ",
   },
   {
     id: 5,
-    src: "/src/assets/images/gallery/gallery-5.jpg",
+    src: gallery5,
     className: "col-span-1 row-span-1",
     roundedClass: "rounded-tr-2xl ",
   },
   {
     id: 6,
-    src: "/src/assets/images/gallery/gallery-6.jpg",
+    src: gallery6,
     className: "col-span-1 row-span-1",
     roundedClass: "rounded-tl-2xl ",
   },
   {
     id: 7,
-    src: "/src/assets/images/gallery/gallery-7.jpg",
+    src: gallery7,
     className: "col-span-2 row-span-1",
     roundedClass: "rounded-tl-2xl ",
   },
   {
     id: 8,
-    src: "/src/assets/images/gallery/gallery-8.jpg",
+    src: gallery8,
     className: "col-span-4 row-span-2",
     roundedClass: "rounded-2xl ",
   },
   {
     id: 9,
-    src: "/src/assets/images/gallery/gallery-9.jpg",
+    src: gallery9,
     className: "col-span-1 row-span-1",
     roundedClass: "rounded-tr-2xl ",
   },
   {
     id: 10,
-    src: "/src/assets/images/gallery/gallery-10.jpg",
+   src: gallery10,
     className: "col-span-1 row-span-1",
     roundedClass: "rounded-tl-2xl ",
   },
   {
     id: 11,
-    src: "/src/assets/images/gallery/gallery-5.jpg",
+    src: gallery5,
     className: "col-span-2 row-span-1",
     roundedClass: "rounded-tl-2xl ",
   },
