@@ -7,7 +7,7 @@ import heroVideo from "../../assets/images/home/hero-video.png";
 
 const HeroSection = () => {
   return (
-    <section className="w-full bg-white py-8 sm:py-10 lg:py-6">
+    <section className="w-full bg-white py-8 sm:py-10 lg:py-12">
 
       <Container>
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.8fr_0.9fr] lg:gap-10">

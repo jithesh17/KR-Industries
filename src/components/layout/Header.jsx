@@ -1,5 +1,7 @@
 
 import { useState } from "react";
+import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 import Container from "../common/Container";
 import Button from "../common/Button";
 
@@ -13,6 +15,7 @@ const Header = () => {
     { name: "Products", href: "/products" },
     { name: "Trading", href: "/trading" },
     { name: "Gallery", href: "/gallery" },
+    
     {
       name: "Infrastructure & Facility",
       href: "/infrastructure",
@@ -35,27 +38,31 @@ const Header = () => {
           </a>
 
           {/* 2. Desktop Navigation */}
-          <div className="hidden items-center gap-6 lg:flex">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                className={`whitespace-nowrap font-archivo text-xs font-medium transition-colors hover:text-[#946603] ${
-                  link.name === "Home"
-                    ? "text-[#946603]"
-                    : "text-gray-600"
-                }`}
-              >
-                {link.name.toUpperCase()}
-              </a>
-            ))}
-          </div>
+         <div className="hidden items-center gap-6 lg:flex">
+  {navLinks.map((link) => (
+    <NavLink
+      key={link.name}
+      to={link.href}
+      className={({ isActive }) =>
+        `whitespace-nowrap font-archivo text-xs font-medium transition-colors ${
+          isActive
+            ? "text-[#946603]"
+            : "text-gray-600 hover:text-[#946603]"
+        }`
+      }
+    >
+      {link.name.toUpperCase()}
+    </NavLink>
+  ))}
+</div>
 
           {/* 3. Desktop Contact Button */}
           <div className="hidden justify-self-end lg:block">
+            <Link to ="/contact">
             <Button variant="primary">
               CONTACT US
             </Button>
+            </Link>
           </div>
 
           {/* 4. Mobile Menu Button */}
@@ -75,17 +82,23 @@ const Header = () => {
         {menuOpen && (
           <div className="flex flex-col gap-5 border-t border-gray-100 py-6 lg:hidden">
 
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={() => setMenuOpen(false)}
-                className="font-archivo text-sm font-medium text-gray-700 transition-colors hover:text-[#946603]"
-              >
-                {link.name}
-              </a>
-            ))}
-
+           {navLinks.map((link) => (
+  <NavLink
+    key={link.name}
+    to={link.href}
+    onClick={() => setMenuOpen(false)}
+    className={({ isActive }) =>
+      `font-archivo text-sm font-medium transition-colors ${
+        isActive
+          ? "text-[#946603]"
+          : "text-gray-700 hover:text-[#946603]"
+      }`
+    }
+  >
+    {link.name}
+  </NavLink>
+))}
+           <Link to="/contact">
             <Button
               variant="primary"
               className="w-full"
@@ -93,6 +106,7 @@ const Header = () => {
             >
               CONTACT US
             </Button>
+            </Link>
 
           </div>
         )}

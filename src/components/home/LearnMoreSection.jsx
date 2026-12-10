@@ -22,7 +22,7 @@ const LearnMoreSection = () => {
   ];
 
   return (
-    <section className="overflow-hidden bg-[#FAFAFA] py-12 sm:py-16 lg:py-20">
+    <section className="overflow-hidden bg-[#FAFAFA] py-8 sm:py-10 lg:py-12">
       <Container>
         <div className="grid grid-cols-1 items-center gap-8 md:gap-10 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-12 xl:grid-cols-[minmax(0,1fr)_320px]">
 

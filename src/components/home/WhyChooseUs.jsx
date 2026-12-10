@@ -28,7 +28,7 @@ const WhyChooseUs = () => {
     },
   ];
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="bg-white py-8 sm:py-12">
       <Container>
         {/* Heading */}
         <div className="text-center">

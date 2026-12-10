@@ -13,7 +13,7 @@ const OurWorkSection = () => {
   ];
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20">
+    <section className="bg-white py-8 sm:py-10 lg:py-12">
       <Container>
         <div className="space-y-6">
 

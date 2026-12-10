@@ -23,7 +23,7 @@ const WelcomeSection = () => {
   ];
 
   return (
-    <section className="overflow-hidden bg-white py-12 sm:py-16 lg:py-20">
+    <section className="overflow-hidden bg-white py-8 sm:py-10 lg:py-12">
       <Container>
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-10">
 

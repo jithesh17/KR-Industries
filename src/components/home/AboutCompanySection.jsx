@@ -12,7 +12,7 @@ const AboutCompanySection = () => {
   ];
 
   return (
-    <section className="bg-white py-16 sm:py-20 lg:py-24">
+    <section className="bg-white py-8 sm:py-10 lg:py-12">
       <Container>
         <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-12">
 

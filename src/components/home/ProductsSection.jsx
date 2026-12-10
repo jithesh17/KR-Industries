@@ -13,7 +13,7 @@ const ProductsSection = () => {
 ];
 
   return (
-    <section className="bg-white py-16 sm:py-20 lg:py-24">
+    <section className="bg-white py-8 sm:py-10 lg:py-12">
       <Container>
         <div className="relative flex items-center justify-center">
   <h2 className="font-inter text-2xl font-bold text-gray-900 sm:text-3xl lg:text-4xl">
